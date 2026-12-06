@@ -20,7 +20,7 @@ Para acessar este repositório, é necessário ter o Git instalado no computador
 Clone o repositório utilizando:
 
 ```bash
-git clone git@github.com:Isac747/aula-13.git
+git clone git@github.com:Isac747/Aula-13.git
 ```
 
 Entre na pasta do projeto:
