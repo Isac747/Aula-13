@@ -1,0 +1,19 @@
+
+# Dependências
+venv/
+.venv/
+__pycache__/
+
+# Arquivos compilados
+*.pyc
+*.pyo
+*.pyd
+
+# Variáveis de ambiente e informações sensíveis
+.env
+.env.*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
